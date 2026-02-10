@@ -1,0 +1,15 @@
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\bin\Debug\net10.0\Esercitazione01.exe
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\bin\Debug\net10.0\Esercitazione01.deps.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\bin\Debug\net10.0\Esercitazione01.runtimeconfig.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\bin\Debug\net10.0\Esercitazione01.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\bin\Debug\net10.0\Esercitazione01.pdb
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.AssemblyInfoInputs.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.AssemblyInfo.cs
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.csproj.CoreCompileInputs.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.sourcelink.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\refint\Esercitazione01.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.pdb
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\Esercitazione01.genruntimeconfig.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione01\obj\Debug\net10.0\ref\Esercitazione01.dll
