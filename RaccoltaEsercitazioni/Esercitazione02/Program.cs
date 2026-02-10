@@ -1,8 +1,38 @@
-﻿// LISTA
-// Creare un'applicazione console che dichiara una lista di interi e stampa in console il primo numero della lista.
+﻿int volte = 0;
+Random random=new Random();
+List<int> listaNumeri = new List<int>();
+while (true)
+{
+    Console.WriteLine("Lancia il dado: premi 1");
+    int valore = int.Parse(Console.ReadLine());
+    if (valore == 1)
+    {
+        int numeroRandom = random.Next(1,7);
+        Console.WriteLine("Vuoi tenere il numero?");
+        int risposta = int.Parse(Console.ReadLine());
+        Console.WriteLine($"Il valore uscito è: {numeroRandom}");
+        if(risposta == 1)
+        {
+            listaNumeri.Add(numeroRandom);
+             volte++; // in questo modo si otterranno 5 risultati premendo 1 e non verranno segnati i risultati ottenuti con altri numeri
+        }
 
-List<int> numeri = new List<int> { 10, 20, 30, 40, 50 };
+       
+        if (volte == 5)
+        {
+             break;
+        }
 
-Console.WriteLine(numeri[0]); // Stampa il primo numero della lista (10)
-Console.WriteLine(numeri[4]); // Stampa il quinto numero della lista (50)
+    }
+    else
+    {
+        Console.WriteLine("input non valido");
+    }
 
+
+}
+
+foreach (var valore in listaNumeri)
+{
+    Console.WriteLine($"Stampo il numero {valore}");
+}

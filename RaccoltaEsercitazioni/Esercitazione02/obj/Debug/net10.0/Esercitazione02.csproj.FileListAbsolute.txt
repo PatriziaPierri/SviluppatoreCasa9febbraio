@@ -1,0 +1,15 @@
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\bin\Debug\net10.0\Esercitazione02.exe
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\bin\Debug\net10.0\Esercitazione02.deps.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\bin\Debug\net10.0\Esercitazione02.runtimeconfig.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\bin\Debug\net10.0\Esercitazione02.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\bin\Debug\net10.0\Esercitazione02.pdb
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.AssemblyInfoInputs.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.AssemblyInfo.cs
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.csproj.CoreCompileInputs.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.sourcelink.json
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\refint\Esercitazione02.dll
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.pdb
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\Esercitazione02.genruntimeconfig.cache
+C:\Users\sviluppatore3\SviluppatoreCasa9febbraio\RaccoltaEsercitazioni\Esercitazione02\obj\Debug\net10.0\ref\Esercitazione02.dll
